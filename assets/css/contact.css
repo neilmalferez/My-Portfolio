@@ -1,0 +1,220 @@
+.contact-page {
+    width: min(100%, 72rem);
+    margin: 0 auto;
+    padding: clamp(3rem, 7vw, 6rem) clamp(1.25rem, 4vw, 4rem);
+}
+
+.contact-hero {
+    margin-bottom: clamp(3rem, 7vw, 5rem);
+}
+
+.section-kicker {
+    margin: 0 0 0.9rem;
+    color: var(--accent);
+    font-size: 0.78rem;
+    line-height: 1;
+    font-weight: 900;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+}
+
+.contact-hero h1 {
+    margin: 0;
+    color: var(--ink);
+    font-size: clamp(2.7rem, 8vw, 6rem);
+    line-height: 0.95;
+    font-weight: 900;
+    letter-spacing: 0;
+}
+
+.contact-hero p {
+    margin: 1.25rem 0 0;
+    color: rgba(60, 64, 72, 0.74);
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    line-height: 1.75;
+    font-weight: 700;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(18rem, 0.7fr);
+    gap: clamp(1.5rem, 4vw, 3rem);
+    align-items: start;
+    padding-top: clamp(2rem, 5vw, 3.5rem);
+    border-top: 1px solid rgba(60, 64, 72, 0.12);
+}
+
+.contact-form {
+    display: grid;
+    gap: 1rem;
+}
+
+.field-group {
+    display: grid;
+    gap: 0.55rem;
+}
+
+.field-group label {
+    color: var(--ink);
+    font-size: 0.84rem;
+    line-height: 1;
+    font-weight: 900;
+}
+
+.field-group input,
+.field-group textarea {
+    width: 100%;
+    border: 1px solid rgba(60, 64, 72, 0.16);
+    border-radius: 0.5rem;
+    padding: 1rem;
+    color: var(--ink);
+    background: rgba(234, 234, 234, 0.58);
+    font: inherit;
+    font-size: 0.98rem;
+    line-height: 1.4;
+    outline: 0;
+    transition:
+        border-color 180ms ease,
+        box-shadow 180ms ease,
+        background-color 180ms ease;
+}
+
+.field-group textarea {
+    min-height: 10rem;
+    resize: vertical;
+}
+
+.field-group input:focus,
+.field-group textarea:focus {
+    border-color: rgba(0, 171, 179, 0.72);
+    background: rgba(234, 234, 234, 0.9);
+    box-shadow: 0 0 0 0.22rem rgba(0, 171, 179, 0.14);
+}
+
+.send-button {
+    min-height: 3.25rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    border-radius: 0.5rem;
+    padding: 1rem 1.35rem;
+    color: var(--ink);
+    background: var(--accent);
+    font-size: 0.95rem;
+    font-weight: 900;
+    line-height: 1;
+    cursor: pointer;
+    box-shadow: 0 0.9rem 2rem rgba(0, 171, 179, 0.18);
+    transition:
+        transform 180ms ease,
+        background-color 180ms ease;
+}
+
+.send-button:hover {
+    background: var(--paper);
+    transform: translateY(-0.18rem);
+}
+
+.send-button:focus-visible {
+    outline: 0.22rem solid rgba(0, 171, 179, 0.45);
+    outline-offset: 0.25rem;
+}
+
+.form-note {
+    min-height: 1.5rem;
+    margin: 0;
+    color: rgba(60, 64, 72, 0.72);
+    font-size: 0.9rem;
+    line-height: 1.5;
+    font-weight: 800;
+}
+
+.contact-details {
+    display: grid;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.contact-card {
+    display: grid;
+    grid-template-columns: 3rem 1fr;
+    gap: 0.85rem;
+    align-items: center;
+}
+
+.contact-icon {
+    width: 3rem;
+    height: 3rem;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    color: var(--ink);
+    background: rgba(0, 171, 179, 0.18);
+}
+
+.contact-icon svg {
+    width: 1.35rem;
+    height: 1.35rem;
+    fill: currentColor;
+}
+
+.contact-card h2 {
+    margin: 0;
+    color: var(--ink);
+    font-size: 0.95rem;
+    line-height: 1.2;
+    font-weight: 900;
+}
+
+.contact-card p,
+.contact-card a {
+    margin: 0.35rem 0 0;
+    color: rgba(60, 64, 72, 0.74);
+    font-size: 0.94rem;
+    line-height: 1.4;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.contact-card a:hover {
+    color: var(--accent);
+}
+
+.contact-socials {
+    display: grid;
+    gap: 0.8rem;
+    padding-top: 0.5rem;
+}
+
+.contact-socials p {
+    margin: 0;
+    color: rgba(60, 64, 72, 0.74);
+    font-size: 0.92rem;
+    line-height: 1.5;
+    font-weight: 800;
+}
+
+.contact-socials .social-links {
+    justify-content: flex-start;
+}
+
+@media (max-width: 54rem) {
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 36rem) {
+    .contact-page {
+        padding-inline: 1.25rem;
+    }
+
+    .send-button {
+        width: 100%;
+    }
+
+    .contact-socials .social-links {
+        justify-content: center;
+    }
+}
