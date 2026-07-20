@@ -138,22 +138,67 @@ if (contactForm) {
     });
 }
 
-// Intro animation when coming from index.html
 if (sessionStorage.getItem("portfolioIntro") === "play") {
-    // Sidebar slides in
+    document.documentElement.classList.remove("intro-active");
+
     gsap.fromTo(
         ".sidebar",
-        { x: "-100%", opacity: 0 },
-        { x: "0%", opacity: 1, duration: 1.2, ease: "power3.out" }
+        { x: "-100%", autoAlpha: 0 },
+        { x: "0%", autoAlpha: 1, duration: 1.2, ease: "power3.out" },
     );
-    
-    // Main content fades in slightly after
+
     gsap.fromTo(
         ".content",
-        { opacity: 0, y: 30 },
-        { opacity: 1, y: 0, duration: 1.2, delay: 0.4, ease: "power3.out" }
+        { autoAlpha: 0, y: 30 },
+        { autoAlpha: 1, y: 0, duration: 1.2, delay: 0.4, ease: "power3.out" },
     );
-    
-    // Clean up so it only runs once per transition
+
     sessionStorage.removeItem("portfolioIntro");
+}
+
+fetch("https://neilmalferez.goatcounter.com/counter//.json")
+    .then((response) => response.json())
+    .then((data) => {
+        const countElements = document.querySelectorAll("#view-count");
+        if (countElements.length > 0 && data.count) {
+            countElements.forEach((el) => (el.innerText = data.count));
+        }
+    })
+    .catch((error) => console.error("Error fetching counter:", error));
+
+const profileNameEl = document.querySelector(".profile-header h1");
+if (profileNameEl && !profileNameEl.querySelector(".name-letter")) {
+    const text = profileNameEl.innerText;
+    profileNameEl.innerHTML = "";
+
+    for (let char of text) {
+        if (char === " ") {
+            profileNameEl.appendChild(document.createTextNode(" "));
+        } else {
+            const span = document.createElement("span");
+            span.innerText = char;
+            span.classList.add("name-letter");
+            profileNameEl.appendChild(span);
+        }
+    }
+
+    const letters = profileNameEl.querySelectorAll(".name-letter");
+
+    if (letters.length > 0) {
+        const animateRandomLetter = () => {
+            const randomIdx = Math.floor(Math.random() * letters.length);
+            const letter = letters[randomIdx];
+
+            letter.classList.add("letter-anim");
+
+            setTimeout(() => {
+                letter.classList.remove("letter-anim");
+            }, 800);
+
+            const nextTime = Math.random() * 2000 + 1000;
+            setTimeout(animateRandomLetter, nextTime);
+        };
+
+        setTimeout(animateRandomLetter, 2000);
+    }
 }

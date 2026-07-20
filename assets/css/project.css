@@ -919,3 +919,126 @@ ul.tech-stack li {
         cursor: auto;
     }
 }
+
+/* Mobile Optimizations */
+@media (max-width: 768px) {
+    .sidebar, .content {
+        padding: 2rem;
+    }
+    h1 {
+        font-size: 2.2rem;
+    }
+    h2 {
+        font-size: 2rem;
+    }
+    .avatar-container {
+        width: 160px;
+        height: 160px;
+    }
+    .project-side-header h1 {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .sidebar, .content {
+        padding: 1.25rem;
+    }
+    h1 {
+        font-size: 1.8rem;
+    }
+    h2 {
+        font-size: 1.6rem;
+    }
+    .avatar-container {
+        width: 140px;
+        height: 140px;
+    }
+    .project-card, .experience-row, .about-subsection {
+        padding: 1.25rem;
+    }
+    .btn-secondary, .btn-primary {
+        padding: 1rem 1.5rem;
+        font-size: 0.9rem;
+    }
+    .meter-list {
+        grid-template-columns: 1fr;
+    }
+    .project-side-header h1 {
+        font-size: 2rem;
+    }
+    .gallery-arrow {
+        width: 36px;
+        height: 36px;
+        font-size: 1.2rem;
+    }
+    .project-thumb-grid {
+        grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+    }
+}
+
+@media (max-height: 600px) and (orientation: landscape) {
+    .sidebar {
+        min-height: auto;
+    }
+    .avatar-container {
+        width: 120px;
+        height: 120px;
+        margin-bottom: 1rem;
+    }
+    .main-image-container {
+        height: 80vh;
+    }
+}
+
+/* Visitor Counter */
+.visitor-counter {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    z-index: 1000;
+    background: var(--bg-card);
+    padding: 0.6rem 1.2rem;
+    border-radius: 999px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    transition: transform 0.3s, color 0.3s, border-color 0.3s;
+    cursor: none;
+}
+.visitor-counter:hover {
+    color: var(--text-primary);
+    transform: translateY(-3px);
+    border-color: var(--accent);
+}
+.visitor-counter i {
+    color: var(--accent);
+    font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+    .visitor-counter {
+        bottom: 1.5rem;
+        right: 1.5rem;
+        padding: 0.5rem 1rem;
+        font-size: 0.85rem;
+        cursor: auto;
+    }
+}
+
+/* Particles Background */
+#particles-js {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;
+    background: var(--bg-main);
+}

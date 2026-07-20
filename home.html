@@ -6,8 +6,15 @@
         <title>Neil M. Alferez | Portfolio</title>
         <link rel="stylesheet" href="assets/css/home.css?v=2.0" />
         <script src="https://unpkg.com/@phosphor-icons/web"></script>
+        <script>
+            // Prevent Flash of Unstyled Content during intro transition
+            if (sessionStorage.getItem("portfolioIntro") === "play") {
+                document.documentElement.classList.add("intro-active");
+            }
+        </script>
     </head>
     <body>
+        <div id="particles-js"></div>
         <div class="cursor-dot"></div>
         <div class="cursor-outline"></div>
 
@@ -22,7 +29,7 @@
                                 class="avatar"
                             />
                         </div>
-                        <h1>Neil M. Alferez</h1>
+                        <h1>NEIL M. ALFEREZ</h1>
                         <p class="subtitle">
                             <i class="ph ph-code"></i> Aspiring Web Developer
                         </p>
@@ -218,10 +225,10 @@
                                     </div>
                                     <div
                                         class="meter-item"
-                                        style="--level: 84%"
+                                        style="--level: 80%"
                                     >
                                         <span>PHP</span>
-                                        <strong>84%</strong>
+                                        <strong>80%</strong>
                                     </div>
                                     <div
                                         class="meter-item"
@@ -337,7 +344,7 @@
                         </div>
                     </section>
 
-                    <section class="about-subsection gsap-reveal">
+                    <!-- <section class="about-subsection gsap-reveal">
                         <div class="subsection-heading">
                             <span>03</span>
                             <h3>Current Focus</h3>
@@ -365,7 +372,7 @@
                                 my work.
                             </li>
                         </ul>
-                    </section>
+                    </section> -->
                 </section>
 
                 <section id="projects" class="content-section">
@@ -636,9 +643,22 @@
             </main>
         </div>
 
+        <!-- Sticky Visitor Counter -->
+        <div class="visitor-counter">
+            <i class="ph ph-eye"></i> <span id="view-count">...</span> Views
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+        <script src="assets/js/particles-config.js"></script>
         <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
         <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
         <script src="assets/js/projects-data.js"></script>
         <script src="assets/js/script.js"></script>
+        <!-- GoatCounter Analytics -->
+        <script
+            data-goatcounter="https://neilmalferez.goatcounter.com/count"
+            async
+            src="//gc.zgo.at/count.js"
+        ></script>
     </body>
 </html>
