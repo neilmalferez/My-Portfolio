@@ -156,7 +156,7 @@ if (sessionStorage.getItem("portfolioIntro") === "play") {
     sessionStorage.removeItem("portfolioIntro");
 }
 
-fetch("https://neilmalferez.goatcounter.com/counter//.json")
+fetch("https://neilmalferez.goatcounter.com/counter/TOTAL.json")
     .then((response) => response.json())
     .then((data) => {
         const countElements = document.querySelectorAll("#view-count");
