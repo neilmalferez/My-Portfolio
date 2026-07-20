@@ -5,6 +5,6 @@ profileGate.addEventListener("click", () => {
     sessionStorage.setItem("portfolioIntro", "play");
 
     window.setTimeout(() => {
-        window.location.href = "index/home.html";
+        window.location.href = "home.html";
     }, 620);
 });

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Neil M. Alferez | Project</title>
+        <link rel="stylesheet" href="assets/css/project.css?v=2.0" />
+        <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    </head>
+    <body class="project-detail-page">
+        <div class="cursor-dot"></div>
+        <div class="cursor-outline"></div>
+
+        <div class="layout-wrapper">
+            <aside class="sidebar project-detail-sidebar">
+                <div class="sidebar-content">
+                    <div class="project-side-header">
+                        <p class="section-desc">Case Study</p>
+                        <h1>Build Snapshot</h1>
+                        <div class="project-side-brief">
+                            <span>Project Brief</span>
+                            <p id="projectSideBrief">
+                                Selected project details and screenshots.
+                            </p>
+                        </div>
+                    </div>
+
+                    <nav class="page-nav">
+                        <a href="index.html#projects" class="nav-link active">
+                            <i class="ph ph-arrow-left"></i> Go Back
+                        </a>
+                        <a href="#project-overview" class="nav-link">
+                            <i class="ph ph-file-text"></i> Project Overview
+                        </a>
+                        <a href="#project-tech" class="nav-link">
+                            <i class="ph ph-stack"></i> Tech Used
+                        </a>
+                    </nav>
+
+                    <div class="social-links">
+                        <a
+                            href="https://github.com/mcknight109"
+                            class="hover-target"
+                            target="_blank"
+                            rel="noreferrer"
+                        >
+                            <i class="ph ph-github-logo"></i> GitHub
+                        </a>
+                        <a
+                            href="https://linkedin.com/in/neilmalferez"
+                            class="hover-target"
+                            target="_blank"
+                            rel="noreferrer"
+                        >
+                            <i class="ph ph-linkedin-logo"></i> LinkedIn
+                        </a>
+                        <a
+                            href="https://facebook.com/mcknight1tt"
+                            class="hover-target"
+                            target="_blank"
+                            rel="noreferrer"
+                        >
+                            <i class="ph ph-facebook-logo"></i> Facebook
+                        </a>
+                    </div>
+                </div>
+            </aside>
+
+            <main class="content project-detail-content">
+                <section class="content-section project-detail-section">
+                    <p class="section-desc gsap-reveal" id="projectType">
+                        Project
+                    </p>
+                    <h2 class="gsap-reveal" id="projectTitle">Project Title</h2>
+
+                    <section class="project-gallery-panel gsap-reveal">
+                        <div class="main-image-container">
+                            <button id="prevImageBtn" class="gallery-arrow hover-target" aria-label="Previous image">
+                                <i class="ph ph-caret-left"></i>
+                            </button>
+                            <img
+                                src=""
+                                alt="Project screenshot"
+                                class="project-main-image"
+                                id="projectMainImage"
+                            />
+                            <button id="nextImageBtn" class="gallery-arrow hover-target" aria-label="Next image">
+                                <i class="ph ph-caret-right"></i>
+                            </button>
+                        </div>
+                        <div
+                            class="project-thumb-grid"
+                            id="projectThumbs"
+                            aria-label="Project screenshots"
+                        ></div>
+                    </section>
+
+                    <div class="project-info-layout">
+                        <div class="project-detail-copy">
+                            <article
+                                class="about-subsection gsap-reveal"
+                                id="project-overview"
+                            >
+                                <div class="subsection-heading">
+                                    <span>01</span>
+                                    <h3>Project Overview</h3>
+                                </div>
+                                <p id="projectDescription"></p>
+                            </article>
+
+                            <article
+                                class="about-subsection gsap-reveal"
+                                id="project-tech"
+                            >
+                                <div class="subsection-heading">
+                                    <span>02</span>
+                                    <h3>Tech Used</h3>
+                                </div>
+                                <div class="tool-list" id="projectTech"></div>
+                            </article>
+                        </div>
+                    </div>
+                </section>
+            </main>
+        </div>
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+        <script src="assets/js/projects-data.js"></script>
+        <script src="assets/js/project.js"></script>
+    </body>
+</html>
